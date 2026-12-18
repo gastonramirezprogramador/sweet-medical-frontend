@@ -1,0 +1,40 @@
+:root {
+  /* Paleta Médica Premium HSL */
+  --color-primary: hsl(220, 85%, 57%);      /* Azul quirúrgico brillante */
+  --color-primary-hover: hsl(220, 85%, 48%);
+  --color-primary-light: hsl(220, 85%, 96%);
+  
+  --color-accent: hsl(175, 75%, 42%);       /* Verde azulado clínico */
+  --color-accent-light: hsl(175, 75%, 95%);
+  
+  --color-bg-base: hsl(210, 40%, 98%);       /* Gris-azul muy suave de fondo */
+  --color-bg-card: hsl(0, 0%, 100%);
+  
+  --color-text-main: hsl(222, 47%, 12%);     /* Azul oscuro para títulos */
+  --color-text-muted: hsl(215, 16%, 47%);    /* Gris para texto secundario */
+  --color-text-tertiary: hsl(215, 16%, 65%);
+  
+  --color-success: hsl(142, 69%, 45%);       /* Verde éxito */
+  --color-success-bg: hsl(142, 69%, 95%);
+  --color-warning: hsl(38, 92%, 50%);        /* Amarillo advertencia */
+  --color-warning-bg: hsl(48, 100%, 96%);
+  --color-error: hsl(0, 84%, 60%);           /* Rojo error */
+  --color-error-bg: hsl(0, 84%, 97%);
+  
+  --color-border: hsl(214, 32%, 91%);
+  --color-border-focus: hsl(220, 85%, 80%);
+
+  /* Sombras y Efectos */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+  --shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05), 0 2px 8px -1px rgba(15, 23, 42, 0.03);
+  --shadow-md: 0 12px 30px -4px rgba(15, 23, 42, 0.08);
+  --blur-glass: blur(12px);
+  --bg-glass: rgba(255, 255, 255, 0.85);
+
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 16px;
+  
+  --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
